@@ -30,7 +30,7 @@ node cli/check-risk.mjs --price 45 --channel marketplace --seal missing --batch 
 Example output:
 ```json
 {
-  "riskScore": 95,
+  "riskScore": 100,
   "riskBand": "CRITICAL_COUNTERFEIT_RISK",
   "flags": [
     "EXTREME_PRICE_ANOMALY_BELOW_RM85",
