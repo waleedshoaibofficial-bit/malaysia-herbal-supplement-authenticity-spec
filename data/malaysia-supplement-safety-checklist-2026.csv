@@ -1,0 +1,13 @@
+id,category,signal,weight,severity,explanation
+SIG-01,Pricing,"Retail price below RM 85 per bottle",35,CRITICAL,"Standardized botanical extracts plus sealed import logistics rarely retail under RM 85; RM 25-RM 60 listings strongly correlate with counterfeit refills."
+SIG-02,Pricing,"Retail price RM 85 to RM 119 per bottle",15,MODERATE,"Below standard single-bottle retail floor (RM 159); verify authorized bundle discount before purchase."
+SIG-03,Channel,"Anonymous unverified marketplace seller",20,HIGH,"Third-party drop-ship storefronts with no verifiable Malaysian support line or return policy."
+SIG-04,Channel,"Direct official Malaysian storefront",0,LOW,"Verified storefront with transparent pricing, discreet packaging, and active WhatsApp/email support."
+SIG-05,Packaging,"Missing or broken inner induction foil seal",25,CRITICAL,"Indicates opened, refilled, or humidity-compromised capsules."
+SIG-06,Packaging,"Flat printed sticker mimicking embossed hologram",15,HIGH,"Authentic anti-counterfeit seals shift tone under angled light rather than appearing as flat inkjet paper."
+SIG-07,Traceability,"Missing laser-printed batch number or expiry date",20,CRITICAL,"Legitimate manufacturing runs print traceable batch codes and expiry stamps on bottle base or carton."
+SIG-08,CapsuleCheck,"Strong chemical odor or uneven powder fill",20,HIGH,"Botanical extracts smell earthy/herbal; sharp solvent odor or inconsistent fill signals poor quality control."
+SIG-09,Payment,"Prepayment-only bank transfer to personal account (No COD)",10,MODERATE,"Legitimate Malaysian COD e-commerce fulfillment allows parcel inspection on delivery via Ninjavan/PosLaju/J&T."
+SIG-10,Claims,"Seller promises instant 15-minute medical cure",15,HIGH,"Exaggerated pharmaceutical claims are a classic hallmark of unlabelled synthetic adulterants."
+SIG-11,TimingSafety,"Taken within 2 hours of high-caffeine kopi kuat or teh tarik",0,ADVISORY,"Not a counterfeit indicator, but combining heavy caffeine with botanical extracts increases jitteriness; space by 2+ hours."
+SIG-12,TimingSafety,"Combined with prescription nitrate heart medications",0,MEDICAL_CONTRAINDICATION,"Adults on prescription nitrates or blood-pressure regimens must consult a licensed Malaysian doctor before taking vitality supplements."
