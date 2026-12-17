@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you cite this dataset or counterfeit risk rubric in an article, consumer guide, or research note, please reference it as below."
+title: "Malaysia Herbal Supplement Authenticity & Counterfeit Risk Specification (2026)"
+version: "1.0.0"
+date-released: "2026-12-17"
+url: "https://www.onyxmen.my/tools/authenticity-checker-malaysia/"
+repository-code: "https://github.com/waleedshoaibofficial-bit/malaysia-herbal-supplement-authenticity-spec"
+license: "CC-BY-4.0"
+authors:
+  - name: "Onyxmen Malaysia Consumer Safety Research"
+    website: "https://www.onyxmen.my/"
+keywords:
+  - Malaysia
+  - herbal supplements
+  - counterfeit detection
+  - consumer safety
+  - open data
