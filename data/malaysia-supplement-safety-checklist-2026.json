@@ -1,0 +1,136 @@
+{
+  "schemaVersion": "1.0.0",
+  "publishedDate": "2026-12-17",
+  "jurisdiction": "Malaysia (MYR)",
+  "license": "CC-BY-4.0",
+  "referenceWebTools": {
+    "authenticityCheckerEN": "https://www.onyxmen.my/tools/authenticity-checker-malaysia/",
+    "authenticityCheckerBM": "https://www.onyxmen.my/ms/alat/semak-botol-original-malaysia/",
+    "formulaFinderEN": "https://www.onyxmen.my/tools/formula-finder-malaysia/",
+    "formulaFinderBM": "https://www.onyxmen.my/ms/alat/kalkulator-suplemen-lelaki-malaysia/"
+  },
+  "counterfeitRiskSignals": [
+    {
+      "id": "SIG-01",
+      "category": "Pricing",
+      "signal": "Retail price below RM 85 per bottle",
+      "weight": 35,
+      "severity": "CRITICAL",
+      "explanation": "Standardized botanical extracts plus sealed import logistics rarely retail under RM 85; RM 25-RM 60 listings strongly correlate with counterfeit refills."
+    },
+    {
+      "id": "SIG-02",
+      "category": "Pricing",
+      "signal": "Retail price RM 85 to RM 119 per bottle",
+      "weight": 15,
+      "severity": "MODERATE",
+      "explanation": "Below standard single-bottle retail floor (RM 159); verify authorized bundle discount before purchase."
+    },
+    {
+      "id": "SIG-03",
+      "category": "Channel",
+      "signal": "Anonymous unverified marketplace seller",
+      "weight": 20,
+      "severity": "HIGH",
+      "explanation": "Third-party drop-ship storefronts with no verifiable Malaysian support line or return policy."
+    },
+    {
+      "id": "SIG-04",
+      "category": "Channel",
+      "signal": "Direct official Malaysian storefront",
+      "weight": 0,
+      "severity": "LOW",
+      "explanation": "Verified storefront with transparent pricing, discreet packaging, and active WhatsApp/email support."
+    },
+    {
+      "id": "SIG-05",
+      "category": "Packaging",
+      "signal": "Missing or broken inner induction foil seal",
+      "weight": 25,
+      "severity": "CRITICAL",
+      "explanation": "Indicates opened, refilled, or humidity-compromised capsules."
+    },
+    {
+      "id": "SIG-06",
+      "category": "Packaging",
+      "signal": "Flat printed sticker mimicking embossed hologram",
+      "weight": 15,
+      "severity": "HIGH",
+      "explanation": "Authentic anti-counterfeit seals shift tone under angled light rather than appearing as flat inkjet paper."
+    },
+    {
+      "id": "SIG-07",
+      "category": "Traceability",
+      "signal": "Missing laser-printed batch number or expiry date",
+      "weight": 20,
+      "severity": "CRITICAL",
+      "explanation": "Legitimate manufacturing runs print traceable batch codes and expiry stamps on bottle base or carton."
+    },
+    {
+      "id": "SIG-08",
+      "category": "CapsuleCheck",
+      "signal": "Strong chemical odor or uneven powder fill",
+      "weight": 20,
+      "severity": "HIGH",
+      "explanation": "Botanical extracts smell earthy/herbal; sharp solvent odor or inconsistent fill signals poor quality control."
+    },
+    {
+      "id": "SIG-09",
+      "category": "Payment",
+      "signal": "Prepayment-only bank transfer to personal account (No COD)",
+      "weight": 10,
+      "severity": "MODERATE",
+      "explanation": "Legitimate Malaysian COD e-commerce fulfillment allows parcel inspection on delivery via Ninjavan/PosLaju/J&T."
+    },
+    {
+      "id": "SIG-10",
+      "category": "Claims",
+      "signal": "Seller promises instant 15-minute medical cure",
+      "weight": 15,
+      "severity": "HIGH",
+      "explanation": "Exaggerated pharmaceutical claims are a classic hallmark of unlabelled synthetic adulterants."
+    },
+    {
+      "id": "SIG-11",
+      "category": "TimingSafety",
+      "signal": "Taken within 2 hours of high-caffeine kopi kuat or teh tarik",
+      "weight": 0,
+      "severity": "ADVISORY",
+      "explanation": "Not a counterfeit indicator, but combining heavy caffeine with botanical extracts increases jitteriness; space by 2+ hours."
+    },
+    {
+      "id": "SIG-12",
+      "category": "TimingSafety",
+      "signal": "Combined with prescription nitrate heart medications",
+      "weight": 0,
+      "severity": "MEDICAL_CONTRAINDICATION",
+      "explanation": "Adults on prescription nitrates or blood-pressure regimens must consult a licensed Malaysian doctor before taking vitality supplements."
+    }
+  ],
+  "riskBands": [
+    {
+      "band": "LOW_RISK",
+      "minScore": 0,
+      "maxScore": 24,
+      "guidance": "Packaging and channel align with standard verification checks."
+    },
+    {
+      "band": "MODERATE_CAUTION",
+      "minScore": 25,
+      "maxScore": 54,
+      "guidance": "Verify seller authorization, batch code, and tamper seal before ingesting."
+    },
+    {
+      "band": "HIGH_COUNTERFEIT_RISK",
+      "minScore": 55,
+      "maxScore": 79,
+      "guidance": "Multiple counterfeit indicators detected. Do not consume without direct brand verification."
+    },
+    {
+      "band": "CRITICAL_COUNTERFEIT_RISK",
+      "minScore": 80,
+      "maxScore": 100,
+      "guidance": "Strong likelihood of counterfeit or adulterated product. Avoid use immediately."
+    }
+  ]
+}
